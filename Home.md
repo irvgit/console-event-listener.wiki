@@ -70,7 +70,7 @@ Listen to events until notified to stop via `stop_listening`, or `notify(0)`.
 
 - `cel::listen_while`
 
-Identical to `listen`, listening will stop after an event occurs and the given predicate returns true.
+Identical to `listen`, except from that listening will stop after an event occurs and the given predicate returns true.
 
 - `stop_listening`
 
