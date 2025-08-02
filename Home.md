@@ -36,7 +36,7 @@ auto on_special_key(cel::special_key key, std::uint8_t flags);
 ```
 
 # Notes
-All callbacks are optional, you need not defined them, for example only one is being defined below
+All callbacks are optional, you need not define them, for example only one is being defined below
 ```cpp
 struct my_engine : cel::console_event_listener {
     auto on_regular_key(auto key, auto flags) {
