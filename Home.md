@@ -99,16 +99,15 @@ private:
                 //error
             }
     }
+    auto after_any_event_handled() {
+        std::println("event handled");
+    }
 public:
     auto run() {
         if (listen() != cel::result_code::success) {
             //error
+            throw 0;
         }
     }
 };
-
-auto main() -> std::int32_t {
-    auto engine = my_engine{};
-    engine.run();
-}
 ```
